@@ -18,8 +18,8 @@
 {"node": "BX9", "boot": 4, "seq": 10, "tick": 12000, "depth_mm": 27, "setup": "bx9-1"}
 {"node": "BX9", "boot": 4, "seq": 11, "tick": 13000, "depth_mm": 25, "setup": "bx9-1"}
 {"node": "BX9", "boot": 4, "seq": 12, "tick": 14000, "depth_mm": 24, "setup": "bx9-1"}
-{"node": "BX9", "boot": 4, "seq": 13, "tick": 15000, "depth_mm": 25, "setup": "bx9-1"}
-{"node": "BX9", "boot": 4, "seq": 14, "tick": 16000, "depth_mm": 25, "setup": "bx9-1"}
 {"node": "U3", "boot": 12, "seq": 13, "tick": 15000, "depth_mm": 32, "setup": "u3-1"}
 {"node": "U3", "boot": 12, "seq": 14, "tick": 16000, "depth_mm": 29, "setup": "u3-1"}
 {"node": "U3", "boot": 12, "seq": 15, "tick": 17000, "depth_mm": 56, "setup": "u3-1"}
+{"node": "BX9", "boot": 4, "seq": 13, "tick": 15000, "depth_mm": 25, "setup": "bx9-1"}
+{"node": "BX9", "boot": 4, "seq": 14, "tick": 16000, "depth_mm": 25, "setup": "bx9-1"}

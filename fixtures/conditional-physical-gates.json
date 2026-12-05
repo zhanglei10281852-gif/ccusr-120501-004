@@ -3,6 +3,11 @@
   "known_before_radio_choice": {
     "van": "van-2",
     "prior_release": 54240,
+    "actually_in_yard_at": [
+      54512,
+      54524
+    ],
+    "access_approach": "staff-way-non-flooded-ramp",
     "local_field_confirmation": "prior-witness-1",
     "independent_west_exit": "west-exit",
     "staff_starts": 52000,
@@ -46,9 +51,10 @@
     "next_confirm": [
       {
         "van": "van-2",
-        "event": "retractable-berth",
+        "event": "retain-active-unload",
         "stop": "drop-A",
-        "at": 58311
+        "at": 58311,
+        "new_entry": false
       },
       {
         "van": "van-3",

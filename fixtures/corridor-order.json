@@ -54,6 +54,21 @@
       ]
     }
   ],
+  "terminal_usage": [
+    {
+      "vehicle": 2,
+      "ticket": 109,
+      "captured_at": 59922,
+      "activated_at": 59924,
+      "reason": "59910 route witness"
+    },
+    {
+      "vehicle": 2,
+      "ticket": 95,
+      "captured_at": 54235,
+      "activated_at": 54239
+    }
+  ],
   "new_vehicle_view": {
     "van": "van-3",
     "permit_format": "segments-json",

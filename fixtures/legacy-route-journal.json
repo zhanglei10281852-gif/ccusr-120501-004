@@ -10,16 +10,23 @@
   "records": [
     {
       "journal_id": "gate-A-95",
-      "local_ms": 7510,
+      "local_ms": 4100,
       "route": "north-link",
       "kind": "right-issued",
       "van": "van-2"
     },
     {
       "journal_id": "gate-A-96",
-      "local_ms": 8020,
+      "local_ms": 4400,
       "route": "north-link",
       "kind": "actually-entered",
+      "van": "van-2"
+    },
+    {
+      "journal_id": "gate-A-115",
+      "local_ms": 8020,
+      "route": "north-link",
+      "kind": "present-by-inner-berth",
       "van": "van-2"
     },
     {

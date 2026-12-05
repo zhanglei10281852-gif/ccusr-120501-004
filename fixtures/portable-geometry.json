@@ -1,0 +1,130 @@
+{
+  "landmarks": [
+    {
+      "station": "depot",
+      "rev": "reference-j5",
+      "points": [
+        [
+          0,
+          0,
+          110
+        ],
+        [
+          0,
+          11,
+          90
+        ],
+        [
+          18,
+          4,
+          128
+        ]
+      ],
+      "coord_origin": "inside-north"
+    },
+    {
+      "station": "spur-C",
+      "rev": "reference-j4",
+      "points": [
+        [
+          0,
+          0,
+          152
+        ],
+        [
+          0,
+          11,
+          138
+        ],
+        [
+          18,
+          4,
+          167
+        ]
+      ],
+      "coord_origin": "west"
+    }
+  ],
+  "actual_reference": [
+    {
+      "probe": "mobile-h7",
+      "site": "drop-A",
+      "rev": "reference-j5",
+      "point_index": 2,
+      "changed_instrument_at": 60030,
+      "applied_at": 60110,
+      "height_corrected_mm": 128
+    },
+    {
+      "probe": "mobile-h7",
+      "site": "spur-C",
+      "rev": "reference-j4",
+      "point_index": 2,
+      "changed_instrument_at": 64000,
+      "applied_at": 65060,
+      "height_corrected_mm": 167
+    }
+  ],
+  "arcs": [
+    {
+      "road": "north-lane",
+      "from": "depot",
+      "to": "drop-A",
+      "normal_length_m": 240,
+      "safe_width_cm": 301,
+      "requires": [
+        "north-link"
+      ]
+    },
+    {
+      "road": "west-escape",
+      "from": "drop-A",
+      "to": "spur-C",
+      "normal_length_m": 180,
+      "safe_width_cm": 304,
+      "requires": [
+        "west-exit"
+      ]
+    },
+    {
+      "road": "outer-bend",
+      "from": "depot",
+      "to": "drop-B",
+      "normal_length_m": 210,
+      "safe_width_cm": 269,
+      "requires": [
+        "footpath"
+      ]
+    },
+    {
+      "road": "back-road",
+      "from": "spur-C",
+      "to": "drop-B",
+      "normal_length_m": 150,
+      "safe_width_cm": 245,
+      "requires": [
+        "path-cut"
+      ]
+    }
+  ],
+  "in_transit_changes": [
+    {
+      "arc": "back-road",
+      "at": [
+        62300,
+        63684
+      ],
+      "max_vehicle_width_cm": 210,
+      "seen_from": "service 7"
+    },
+    {
+      "arc": "north-lane",
+      "at": [
+        58300,
+        62120
+      ],
+      "closure_due": 58800,
+      "seen_from": "gate E1"
+    }
+  ]
+}
