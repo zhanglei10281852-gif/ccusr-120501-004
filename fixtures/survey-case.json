@@ -127,7 +127,12 @@
       "actual_at": 64594,
       "width_confirmed_cm": 269,
       "on_site_witness": "gauge-retry-6",
-      "date_map": "depot-L2"
+      "date_map": "depot-L2",
+      "actual_scan": 15
     }
-  ]
+  ],
+  "sampling_radius_cm": {
+    "native_max_gap": 13,
+    "evidence_radius_per_valid_point": 7
+  }
 }

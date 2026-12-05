@@ -1,0 +1,102 @@
+{
+  "old_observed_map": "depot-L1",
+  "new_received_map": "depot-L2",
+  "source_geometry": "authority-layers.geojson",
+  "anchors": [
+    {
+      "source_m": [
+        0,
+        0
+      ],
+      "site_cm": [
+        2210,
+        110
+      ]
+    },
+    {
+      "source_m": [
+        1,
+        0
+      ],
+      "site_cm": [
+        2310,
+        120
+      ]
+    },
+    {
+      "source_m": [
+        0,
+        1
+      ],
+      "site_cm": [
+        2220,
+        10
+      ]
+    }
+  ],
+  "room_input": [
+    {
+      "site": "drop-B",
+      "lane_config": "switch-B",
+      "adopted_map": "depot-L2",
+      "at": 64632,
+      "width_cm": 269
+    },
+    {
+      "site": "spur-C",
+      "lane_config": "switch-C",
+      "adopted_map": "depot-L1",
+      "at": 64301,
+      "width_cm": 304
+    }
+  ],
+  "candidate_orders": [
+    {
+      "van": "van-7",
+      "needs_wheel_bands": [
+        [
+          -98,
+          -72
+        ],
+        [
+          72,
+          98
+        ]
+      ],
+      "min_width_cm": 252,
+      "site": "drop-B",
+      "request_at": 64640
+    },
+    {
+      "van": "van-9",
+      "needs_wheel_bands": [
+        [
+          -116,
+          -102
+        ],
+        [
+          102,
+          116
+        ]
+      ],
+      "min_width_cm": 252,
+      "site": "drop-B",
+      "request_at": 64641
+    }
+  ],
+  "downstream_answers": [
+    {
+      "vehicle": "van-7",
+      "site": "drop-B",
+      "first_status": "actual-lane-ack",
+      "at": 64662,
+      "ref": "scan-15"
+    },
+    {
+      "vehicle": "van-9",
+      "site": "drop-B",
+      "first_status": "requires-extra-sampling",
+      "at": 64661
+    }
+  ]
+}

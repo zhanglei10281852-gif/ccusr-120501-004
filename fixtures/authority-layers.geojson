@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "observation_basis": "survey-local-metres",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "track-5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.5,
+            1.0
+          ],
+          [
+            1.2,
+            1.08
+          ],
+          [
+            1.8,
+            1.25
+          ]
+        ]
+      },
+      "properties": {
+        "submitted_at": 64411,
+        "request": "road-review-47",
+        "area": "outer-bend",
+        "map": "depot-L2",
+        "wheel_side": "lateral-plus"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "narrow-confirmed",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.6,
+              0.5
+            ],
+            [
+              1.0,
+              0.51
+            ],
+            [
+              1.0,
+              0.8
+            ],
+            [
+              0.6,
+              0.81
+            ],
+            [
+              0.6,
+              0.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "submitted_at": 64412,
+        "area": "back-road",
+        "map": "depot-L2",
+        "max_width_cm": 210
+      }
+    }
+  ]
+}
