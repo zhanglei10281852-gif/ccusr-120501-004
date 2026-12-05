@@ -1,0 +1,64 @@
+{
+  "georeference": "depot-L2",
+  "scenario": "供旧验收台缩小或保留未知的累计流量接续边界",
+  "terminal_events": [
+    {
+      "device": "S1",
+      "gate": "footpath",
+      "at": 64950,
+      "active": "open",
+      "adopted": "diversion-s2"
+    },
+    {
+      "device": "W1",
+      "gate": "west-exit",
+      "at": 65090,
+      "active": "open",
+      "adopted": "return-only"
+    },
+    {
+      "device": "S1",
+      "gate": "footpath",
+      "at": 65510,
+      "active": "closing",
+      "adopted": "pending-measurement"
+    }
+  ],
+  "front": {
+    "van": "van-7",
+    "actual_to_outer_bend": 64993,
+    "already_held_current_allowance": "trail-pass-7",
+    "past_inner_checkpoint_at": 65110,
+    "continuation_requires": "retain-or-retreat",
+    "safe_return_at": [
+      65612,
+      65614
+    ]
+  },
+  "following": {
+    "van": "van-9",
+    "needs_departure_at": 65470,
+    "complete_trip_time_ms": 1100,
+    "existing_order_state": "waiting",
+    "route_options": [
+      "west-escape",
+      "outer-bend"
+    ]
+  },
+  "physical_followup": [
+    {
+      "operator": "field-6",
+      "request": "measuring-wire-41",
+      "at": 65680,
+      "actual_diversion_flow_l_s": 12.6
+    },
+    {
+      "operator": "road-audit-cabin",
+      "request": "measuring-wire-41",
+      "adopted": "depot-L2",
+      "at": 66030,
+      "referenced_scan": "scan-15",
+      "physical_confirmation": "finally-reconnected"
+    }
+  ]
+}

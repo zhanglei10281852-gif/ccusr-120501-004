@@ -1,0 +1,110 @@
+{
+  "unit": "litre",
+  "clocks": [
+    {
+      "device": "inlet-1",
+      "boot": 7,
+      "local": 150,
+      "common": [
+        64600,
+        64606
+      ]
+    },
+    {
+      "device": "outlet-2",
+      "boot": 12,
+      "local": 105,
+      "common": [
+        64602,
+        64607
+      ]
+    },
+    {
+      "device": "outlet-2",
+      "boot": 13,
+      "local": 2,
+      "common": [
+        65540,
+        65546
+      ]
+    }
+  ],
+  "range": [
+    {
+      "meter": 1,
+      "range_id": 3,
+      "revision": "upper13",
+      "scale_l": [
+        0.095,
+        0.105
+      ],
+      "over_max_l_per_s": [
+        90,
+        null
+      ],
+      "real_join": "ditch-A",
+      "active_from": 64600
+    },
+    {
+      "meter": 2,
+      "range_id": 4,
+      "revision": "lower4",
+      "scale_l": [
+        0.1,
+        0.11
+      ],
+      "real_join": "discharge-cut",
+      "active_from": 64600
+    },
+    {
+      "meter": 2,
+      "range_id": 5,
+      "revision": "lower5",
+      "scale_l": [
+        0.09,
+        0.102
+      ],
+      "real_join": "safe-bypass",
+      "active_from": 65546
+    }
+  ],
+  "geometry": [
+    {
+      "reach": "outer-bend",
+      "segment": "wheel-cm0-269",
+      "water_mm": [
+        0,
+        56
+      ],
+      "surface_area_m2": [
+        15.8,
+        17.4
+      ]
+    },
+    {
+      "reach": "spur-C",
+      "segment": "escape-side",
+      "water_mm": [
+        0,
+        110
+      ],
+      "surface_area_m2": [
+        30.1,
+        35.3
+      ]
+    }
+  ],
+  "valve_adopted": [
+    {
+      "topic": "physical-hose",
+      "device": "outlet-2",
+      "from": "discharge-cut",
+      "to": "safe-bypass",
+      "adopted_common": [
+        65548,
+        65555
+      ],
+      "permit": "signed-local-4"
+    }
+  ]
+}
