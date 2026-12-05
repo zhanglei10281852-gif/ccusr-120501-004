@@ -1,0 +1,155 @@
+{
+  "gateways": [
+    "dock-west",
+    "dock-new"
+  ],
+  "probes": [
+    {
+      "node": 17,
+      "kind": "A",
+      "point": "under-east",
+      "period_ms": 1000
+    },
+    {
+      "node": 22,
+      "kind": "A",
+      "point": "under-west",
+      "period_ms": 2000
+    },
+    {
+      "node": "U3",
+      "kind": "B",
+      "point": "path-cut",
+      "period_ms": 1000
+    },
+    {
+      "node": "BX9",
+      "kind": "B",
+      "point": "under-west",
+      "period_ms": 1000
+    }
+  ],
+  "setup": [
+    {
+      "node": 17,
+      "version": "A17-s0",
+      "active_from": 0,
+      "scale_mm": [
+        2,
+        5
+      ],
+      "zero_pulse": 1000,
+      "error_mm": 3
+    },
+    {
+      "node": 17,
+      "version": "A17-s1",
+      "active_from": 9600,
+      "scale_mm": [
+        1,
+        2
+      ],
+      "zero_pulse": 1007,
+      "error_mm": 6
+    },
+    {
+      "node": 22,
+      "version": "A22-s0",
+      "active_from": 0,
+      "scale_mm": [
+        1,
+        3
+      ],
+      "zero_pulse": 1030,
+      "error_mm": 4
+    }
+  ],
+  "assignment": [
+    {
+      "node": 17,
+      "point": "under-east",
+      "from": 0,
+      "until": 80000
+    },
+    {
+      "node": 22,
+      "point": "under-west",
+      "from": 0,
+      "until": 18000
+    },
+    {
+      "node": "BX9",
+      "point": "under-west",
+      "from": 13000,
+      "until": 80000
+    },
+    {
+      "node": "U3",
+      "point": "path-cut",
+      "from": 0,
+      "until": 80000
+    }
+  ],
+  "clock": [
+    {
+      "node": 17,
+      "probe_boot_label": "A17-early",
+      "local": 4015,
+      "common": [
+        4986,
+        5010
+      ]
+    },
+    {
+      "node": 17,
+      "probe_boot_label": "A17-early",
+      "local": 6023,
+      "common": [
+        6980,
+        7016
+      ]
+    },
+    {
+      "node": 17,
+      "probe_boot_label": "A17-late",
+      "local": 7,
+      "common": [
+        10090,
+        10124
+      ]
+    },
+    {
+      "node": 22,
+      "probe_boot_label": "A22-b",
+      "local": 3010,
+      "common": [
+        4020,
+        4055
+      ]
+    }
+  ],
+  "handoff": {
+    "until": 17000,
+    "slot_ms": 1000,
+    "frames_per_slot": 2,
+    "workers": [
+      "field-6"
+    ],
+    "old_frames": 5,
+    "backup_sync_slots": 3,
+    "overlap": [
+      12000,
+      17000
+    ],
+    "point_tolerance_ms": {
+      "under-east": 2500,
+      "under-west": 4500,
+      "path-cut": 2500
+    },
+    "walk_ms": {
+      "under-east": 6000,
+      "under-west": 4000,
+      "path-cut": 3000
+    }
+  }
+}

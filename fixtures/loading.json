@@ -1,0 +1,144 @@
+{
+  "stops": [
+    {
+      "id": "drop-A",
+      "section": "north-link",
+      "valid_until": 62000,
+      "berths": 2
+    },
+    {
+      "id": "drop-B",
+      "section": "footpath",
+      "valid_until": 64500,
+      "berths": 1
+    },
+    {
+      "id": "spur-C",
+      "section": "west-exit",
+      "valid_until": 65300,
+      "berths": 1
+    }
+  ],
+  "work": [
+    {
+      "delivery": "van-2",
+      "point": "drop-A",
+      "at": 53970,
+      "status": "departed",
+      "units": 9
+    },
+    {
+      "delivery": "van-2",
+      "point": "drop-A",
+      "at": 58740,
+      "status": "partly_unloaded",
+      "units": 3
+    },
+    {
+      "delivery": "van-3",
+      "point": "drop-B",
+      "at": 55832,
+      "status": "queued",
+      "units": 6
+    },
+    {
+      "delivery": "van-5",
+      "point": "spur-C",
+      "at": 56200,
+      "status": "queued",
+      "units": 7
+    }
+  ],
+  "waiting_windows": [
+    {
+      "stop": "drop-A",
+      "from": 57700,
+      "until": 60000,
+      "walkout_if_closed": "spur-C"
+    },
+    {
+      "stop": "drop-B",
+      "from": 58000,
+      "until": 63110,
+      "walkout_if_closed": "spur-C"
+    }
+  ],
+  "barrier_permits": [
+    {
+      "action": "close",
+      "at": 58800,
+      "source": "tablet-2",
+      "local_position": "depot",
+      "scope": "north-link"
+    }
+  ],
+  "site_legs": [
+    {
+      "section": "north-link",
+      "ends": [
+        "depot",
+        "drop-A"
+      ],
+      "road": "north-lane",
+      "at_ms": 58000,
+      "minimum_width_cm": 260
+    },
+    {
+      "section": "footpath",
+      "ends": [
+        "drop-A",
+        "drop-B"
+      ],
+      "road": "cross-lane",
+      "at_ms": 58300,
+      "minimum_width_cm": 255
+    },
+    {
+      "section": "west-exit",
+      "ends": [
+        "drop-A",
+        "spur-C"
+      ],
+      "road": "old-west",
+      "at_ms": 58020,
+      "minimum_width_cm": 280
+    }
+  ],
+  "gate_joins": [
+    {
+      "section": "north-link",
+      "readbacks": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "section": "footpath",
+      "readbacks": [
+        "S1"
+      ]
+    },
+    {
+      "section": "west-exit",
+      "readbacks": [
+        "W1"
+      ]
+    }
+  ],
+  "actual_berth_inputs": [
+    {
+      "at": 58160,
+      "stop": "drop-A",
+      "occupied": 1,
+      "device": "bay-south",
+      "tag": "bay-S-9"
+    },
+    {
+      "at": 59180,
+      "stop": "drop-B",
+      "occupied": 0,
+      "device": "bay-west",
+      "tag": "bay-W-6"
+    }
+  ]
+}

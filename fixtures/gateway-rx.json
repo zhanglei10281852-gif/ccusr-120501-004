@@ -1,0 +1,47 @@
+[
+  {
+    "gateway": "dock-west",
+    "receive_ms": 5019,
+    "chunk_hex": "a55a0911feffaf0f00001c047aa365ae"
+  },
+  {
+    "gateway": "dock-new",
+    "receive_ms": 5090,
+    "chunk_hex": "a55a0911feffaf0f00001c047aa365ae"
+  },
+  {
+    "gateway": "dock-west",
+    "receive_ms": 6050,
+    "chunk_hex": "a55a0911ffff9c"
+  },
+  {
+    "gateway": "dock-west",
+    "receive_ms": 7040,
+    "chunk_hex": "13000024049f10ae52a55a0911000087170000320406bdda66"
+  },
+  {
+    "gateway": "dock-west",
+    "receive_ms": 7070,
+    "chunk_hex": "a55a09161a00c20b0000370435e83268"
+  },
+  {
+    "gateway": "dock-new",
+    "receive_ms": 10145,
+    "chunk_hex": "a55a09110000070000001c0460ebada1a55a0911"
+  },
+  {
+    "gateway": "dock-new",
+    "receive_ms": 11142,
+    "chunk_hex": "0100f1030000660456fabc3c"
+  },
+  {
+    "gateway": "dock-west",
+    "receive_ms": 13000,
+    "chunk_hex": "a55a0911000087170000320406bdda66"
+  },
+  {
+    "gateway": "dock-new",
+    "receive_ms": 14400,
+    "chunk_hex": "a55a09110000070000001c0460ebada1"
+  }
+]

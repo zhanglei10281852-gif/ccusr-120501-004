@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "id": "north-link",
+      "points": [
+        "under-east",
+        "path-cut"
+      ]
+    },
+    {
+      "id": "footpath",
+      "points": [
+        "under-west",
+        "path-cut"
+      ]
+    },
+    {
+      "id": "west-exit",
+      "points": [
+        "under-west"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "point": "under-east",
+      "low_mm": 32,
+      "duration_ms": 4200,
+      "max_gap_ms": 1300
+    },
+    {
+      "point": "under-west",
+      "low_mm": 29,
+      "duration_ms": 5200,
+      "max_gap_ms": 2100
+    },
+    {
+      "point": "path-cut",
+      "low_mm": 44,
+      "duration_ms": 4100,
+      "max_gap_ms": 1500
+    }
+  ],
+  "inspection": [
+    {
+      "id": "f1",
+      "worker": "field-6",
+      "point": "under-east",
+      "kind": "arrived",
+      "at": 14900
+    },
+    {
+      "id": "f2",
+      "worker": "field-6",
+      "point": "under-east",
+      "kind": "staff_gauge",
+      "depth_mm": 31,
+      "at": 16100
+    },
+    {
+      "id": "f3",
+      "worker": "field-6",
+      "point": "under-west",
+      "kind": "request",
+      "at": 14500
+    }
+  ]
+}

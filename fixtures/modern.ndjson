@@ -1,0 +1,7 @@
+{"node": "U3", "boot": 4, "seq": 4, "tick": 4000, "depth_mm": 82, "setup": "u3-1"}
+{"node": "U3", "boot": 4, "seq": 5, "tick": 5000, "depth_mm": 43, "setup": "u3-1"}
+{"node": "U3", "boot": 4, "seq": 6, "tick": 6000, "depth_mm": 21, "setup": "u3-1"}
+{"node": "U3", "boot": 4, "seq": 7, "tick": 7000, "depth_mm": 26, "setup": "u3-1"}
+{"node": "U3", "boot": 4, "seq": 8, "tick": 8000, "depth_mm": 27, "setup": "u3-1"}
+{"node": "U3", "boot": 4, "seq": 9, "tick": 9000, "depth_mm": 29, "setup": "u3-1"}
+{"node": "U3", "boot": 4, "seq": 10, "tick": 10000, "depth_mm": 57, "setup": "u3-1"}

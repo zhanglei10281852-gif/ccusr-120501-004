@@ -1,0 +1,140 @@
+{
+  "edges": [
+    {
+      "section": "north-link",
+      "near": "depot",
+      "far": "crossing",
+      "barriers": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "section": "footpath",
+      "near": "crossing",
+      "far": "south",
+      "barriers": [
+        "S1"
+      ]
+    },
+    {
+      "section": "west-exit",
+      "near": "crossing",
+      "far": "yard",
+      "barriers": [
+        "W1"
+      ]
+    }
+  ],
+  "devices": [
+    {
+      "id": "E1",
+      "kind": "contact",
+      "site": "depot"
+    },
+    {
+      "id": "E2",
+      "kind": "timed",
+      "site": "crossing"
+    },
+    {
+      "id": "S1",
+      "kind": "timed",
+      "site": "south"
+    },
+    {
+      "id": "W1",
+      "kind": "contact",
+      "site": "yard"
+    }
+  ],
+  "contacts": [
+    {
+      "barrier": "E1",
+      "boot": 8,
+      "seq": 61,
+      "tick": 21023,
+      "closed_contact": true,
+      "open_contact": false
+    },
+    {
+      "barrier": "E1",
+      "boot": 8,
+      "seq": 62,
+      "tick": 22008,
+      "closed_contact": true,
+      "open_contact": true
+    }
+  ],
+  "timed_status": [
+    {
+      "barrier": "E2",
+      "boot": 6,
+      "seq": 100,
+      "tick": 140,
+      "actual_position": "opening",
+      "command_id": "k53"
+    },
+    {
+      "barrier": "E2",
+      "boot": 6,
+      "seq": 101,
+      "tick": 308,
+      "actual_position": "open",
+      "command_id": "k53"
+    }
+  ],
+  "late_shift_clock": [
+    {
+      "barrier": "E1",
+      "boot": 8,
+      "local": 21023,
+      "common": [
+        58003,
+        58004
+      ]
+    },
+    {
+      "barrier": "E2",
+      "boot": 6,
+      "local": 308,
+      "common": [
+        58455,
+        58457
+      ]
+    },
+    {
+      "barrier": "S1",
+      "boot": 3,
+      "local": 0,
+      "common": [
+        52100,
+        52115
+      ]
+    },
+    {
+      "barrier": "W1",
+      "boot": 8,
+      "local": 19000,
+      "common": [
+        52100,
+        52105
+      ]
+    }
+  ],
+  "normal_response_delay_ms": {
+    "E1": 210,
+    "E2": 190,
+    "S1": 170,
+    "W1": 245
+  },
+  "local_close": [
+    {
+      "terminal": "tablet-2",
+      "section": "north-link",
+      "barrier": "E1",
+      "id": "cut-4",
+      "at": 58800
+    }
+  ]
+}

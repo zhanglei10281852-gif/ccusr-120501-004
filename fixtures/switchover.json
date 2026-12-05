@@ -1,0 +1,119 @@
+{
+  "scenario": "evening",
+  "offset_ms": 40000,
+  "start_common_ms": 52000,
+  "old_gateway_deadline_ms": 57000,
+  "worker": {
+    "id": "field-6",
+    "starting_point": "junction-yard",
+    "available_from": 52000,
+    "routes": [
+      {
+        "point": "under-east",
+        "walk_ms": 2100,
+        "carry_old_recorder_ms": 1400
+      },
+      {
+        "point": "under-west",
+        "walk_ms": 2600,
+        "install_backup_ms": 2200
+      }
+    ]
+  },
+  "pending": [
+    {
+      "point": "under-east",
+      "need": "read_old_cache",
+      "slots": 3
+    },
+    {
+      "point": "under-west",
+      "need": "backup_clock_sync",
+      "slots": 3
+    }
+  ],
+  "field_samples": [
+    {
+      "point": "under-east",
+      "witness": "warden-east",
+      "depth_mm": 21,
+      "at": 58100
+    },
+    {
+      "point": "under-west",
+      "witness": "warden-west",
+      "depth_mm": 23,
+      "at": 58600
+    },
+    {
+      "point": "path-cut",
+      "witness": "warden-cut",
+      "depth_mm": 27,
+      "at": 57900
+    }
+  ],
+  "watch_assignments": [
+    {
+      "point": "under-east",
+      "witness": "warden-east",
+      "from": 52000,
+      "until": 65000
+    },
+    {
+      "point": "under-west",
+      "witness": "warden-west",
+      "from": 52000,
+      "until": 65000
+    },
+    {
+      "point": "path-cut",
+      "witness": "warden-cut",
+      "from": 52000,
+      "until": 65000
+    }
+  ],
+  "field_journeys": [
+    {
+      "point": "under-east",
+      "arrives_ms": 54100,
+      "reads_to_ms": 55500,
+      "continued_period_ms": 1000
+    },
+    {
+      "point": "under-west",
+      "arrives_ms": 54500,
+      "checks_backup_ms": 56700,
+      "continued_period_ms": 1000
+    }
+  ],
+  "observations_end_ms": 65000,
+  "legacy_clock": {
+    "node": 17,
+    "probe_boot_label": "A17-evening",
+    "offset": [
+      46980,
+      47020
+    ],
+    "calibration": "A17-s1"
+  },
+  "modern_clock": [
+    {
+      "node": "U3",
+      "boot": 12,
+      "offset": [
+        48990,
+        49010
+      ],
+      "setup": "u3-1"
+    },
+    {
+      "node": "BX9",
+      "boot": 4,
+      "offset": [
+        48995,
+        49005
+      ],
+      "setup": "bx9-1"
+    }
+  ]
+}
