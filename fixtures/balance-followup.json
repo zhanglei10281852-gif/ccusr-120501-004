@@ -102,7 +102,9 @@
     },
     "certified_flow_intervals": "safe-bypass-intervals.ndjson",
     "actual_switchyard_capture": "junction-feedback.ndjson",
-    "local_authority_import": "reopen-terminal.sqlite3"
+    "local_authority_import": "reopen-terminal.sqlite3",
+    "receive_water_intervals_at": 67022,
+    "prior_hardware_limits": "locked-flow-offers.ndjson"
   },
   "physical_followup": [
     {

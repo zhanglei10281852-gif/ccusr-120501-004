@@ -7,3 +7,7 @@
 {"at": 66060, "unit": "S1-device-6", "type": "actual-gate", "local_ref": "R-B18", "section": "outer-bend", "state": "open"}
 {"at": 66768, "unit": "van-11", "type": "arrival", "local_ref": "R-B18", "section": "outer-bend", "at_full_berth": true}
 {"at": 66812, "unit": "warehouse-side", "type": "unloaded", "local_ref": "R-B18", "van": "van-11", "article": "pump-spares-N17"}
+{"at": 66891, "unit": "dispatch-3", "type": "new-request", "section": "outer-bend", "van": "van-14", "expected_arrival_at": 67511, "needs_berth_until": 67588}
+{"at": 66895, "unit": "position-board-2", "type": "hold", "section": "outer-bend", "van": "van-14", "local_ref": "R-B18", "missing": "O2-duration-beyond-lock"}
+{"at": 67022, "unit": "field-6", "type": "actual-survey-delivered", "section": "outer-bend", "local_ref": "R-B19", "actual_trip_receipt": "R-B18"}
+{"at": 67027, "unit": "position-board-2", "type": "actual-trip-verified", "section": "outer-bend", "local_ref": "R-B19", "actual_trip_receipt": "R-B18", "future_arrivals_enabled": false}
