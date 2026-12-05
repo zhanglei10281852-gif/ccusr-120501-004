@@ -1,0 +1,90 @@
+{
+  "rulebook": "bay-side-7",
+  "vehicle_io": [
+    {
+      "device": "van-2",
+      "time": 58010,
+      "kind": "reopen-path-request",
+      "ticket": "gate-A-95",
+      "width_cm": 282
+    },
+    {
+      "device": "van-2",
+      "time": 58690,
+      "kind": "actually-offloaded",
+      "stop": "drop-A",
+      "crate_ids": [
+        "BX-41",
+        "BX-42",
+        "BX-56"
+      ]
+    },
+    {
+      "device": "van-2",
+      "time": 59940,
+      "kind": "actually-standing",
+      "stop": "spur-C",
+      "width_cm": 282
+    }
+  ],
+  "unloading_handheld": [
+    {
+      "at": 58740,
+      "station": "drop-A",
+      "type": "cargo-sensed",
+      "id": "pallet-A1",
+      "cards": [
+        "BX-41",
+        "BX-42",
+        "BX-56"
+      ]
+    },
+    {
+      "at": 59500,
+      "station": "drop-A",
+      "type": "depart-pallet",
+      "ids": [
+        "BX-41"
+      ],
+      "move": "shift-pallet-7"
+    },
+    {
+      "at": 60330,
+      "station": "spur-C",
+      "type": "receive-pallet",
+      "ids": [
+        "BX-41"
+      ],
+      "move": "shift-pallet-7"
+    }
+  ],
+  "backup_holding_sites": [
+    {
+      "name": "spur-C",
+      "from": 58800,
+      "until": 64200,
+      "max_pallets": 4,
+      "accept": [
+        "outside"
+      ]
+    },
+    {
+      "name": "drop-A",
+      "from": 57500,
+      "until": 64500,
+      "max_pallets": 3,
+      "accept": [
+        "outside",
+        "lift"
+      ]
+    }
+  ],
+  "later_arrivals": [
+    {
+      "van": "van-3",
+      "seen_at": 63090,
+      "required": "drop-B",
+      "width_cm": 252
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "clock_model": "gateway-local-ms",
+  "observation_limit_ms": 1360,
+  "routes": [
+    {
+      "id": "mobile-run-4",
+      "sources": [
+        "under-west",
+        "path-cut"
+      ],
+      "out_of_service_by": 56530
+    },
+    {
+      "id": "mobile-run-5",
+      "sources": [
+        "under-west",
+        "ditch-internal"
+      ],
+      "in_service_after": 56510
+    }
+  ],
+  "comparison_observations": [
+    {
+      "point": "ditch-internal",
+      "at": 57050,
+      "probe": "ditch-3",
+      "reference_id": "yard-b7",
+      "level_range_mm": [
+        19,
+        28
+      ]
+    },
+    {
+      "point": "path-cut",
+      "at": 56582,
+      "probe": "U3",
+      "reference_id": "west-hyd-2",
+      "level_range_mm": [
+        39,
+        55
+      ]
+    },
+    {
+      "point": "under-west",
+      "at": 56742,
+      "probe": "BX9",
+      "reference_id": "yard-b7",
+      "level_range_mm": [
+        17,
+        29
+      ]
+    }
+  ],
+  "manual_valves": [
+    {
+      "at": 56341,
+      "valve": "V-45",
+      "actual_outlet": "path-cut",
+      "installed_pipe": "mobile-run-4"
+    },
+    {
+      "at": 56675,
+      "valve": "V-45",
+      "actual_outlet": "ditch-internal",
+      "installed_pipe": "mobile-run-5"
+    }
+  ],
+  "turns": [
+    {
+      "at": 56500,
+      "queue_id": "rain-3",
+      "operation": "suspend-north",
+      "request_only": true
+    },
+    {
+      "at": 58725,
+      "queue_id": "rain-3",
+      "operation": "suspend-north",
+      "request_only": false
+    }
+  ]
+}
