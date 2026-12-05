@@ -1,0 +1,114 @@
+{
+  "record_set": "换网关晚班的两种条件来件；barriers.json 的固定开位与双触点矛盾属于另一轮故障采集。",
+  "known_before_radio_choice": {
+    "van": "van-2",
+    "prior_release": 54240,
+    "local_field_confirmation": "prior-witness-1",
+    "independent_west_exit": "west-exit",
+    "staff_starts": 52000
+  },
+  "radio_east_and_worker_west": {
+    "first_dispatch": "radio-east",
+    "recorded_at": 52800,
+    "gates": [
+      {
+        "gate": "E1",
+        "state": "open",
+        "time_bounds": [
+          58020,
+          58031
+        ],
+        "source": "manual-pins"
+      },
+      {
+        "gate": "E2",
+        "state": "open",
+        "time_bounds": [
+          58098,
+          58102
+        ],
+        "source": "new-actuator"
+      },
+      {
+        "gate": "W1",
+        "state": "open",
+        "time_bounds": [
+          58890,
+          58910
+        ],
+        "source": "manual-pins"
+      }
+    ],
+    "next_confirm": [
+      {
+        "van": "van-2",
+        "event": "retractable-berth",
+        "stop": "drop-A",
+        "at": 58311
+      },
+      {
+        "van": "van-3",
+        "event": "suspends-at-recheck",
+        "stop": "drop-B",
+        "at": 59000
+      }
+    ],
+    "west_actual_setup": {
+      "worker": "field-6",
+      "acknowledged_at": 57880,
+      "starts_observation_at": 60100
+    }
+  },
+  "radio_west_and_worker_east": {
+    "first_dispatch": "radio-west",
+    "recorded_at": 52800,
+    "gates": [
+      {
+        "gate": "S1",
+        "state": "open",
+        "time_bounds": [
+          63005,
+          63012
+        ],
+        "source": "new-actuator"
+      },
+      {
+        "gate": "W1",
+        "state": "open",
+        "time_bounds": [
+          58890,
+          58910
+        ],
+        "source": "manual-pins"
+      },
+      {
+        "gate": "E1",
+        "state": "closed",
+        "time_bounds": [
+          58800,
+          58803
+        ],
+        "source": "tablet-2"
+      }
+    ],
+    "east_cache": {
+      "read_at": 55500,
+      "clock_calibration_received": 61500,
+      "can_evaluate_from": 61500
+    },
+    "next_confirm": [
+      {
+        "van": "van-2",
+        "event": "alternate-berth",
+        "stop": "spur-C",
+        "at": 59940
+      },
+      {
+        "van": "van-3",
+        "event": "direct-entrance-accepted",
+        "stop": "drop-B",
+        "at": 63090
+      }
+    ]
+  }
+}

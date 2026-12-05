@@ -30,7 +30,7 @@
     {
       "delivery": "van-2",
       "point": "drop-A",
-      "at": 58740,
+      "at": 58690,
       "status": "partly_unloaded",
       "units": 3
     },
@@ -139,6 +139,23 @@
       "occupied": 0,
       "device": "bay-west",
       "tag": "bay-W-6"
+    }
+  ],
+  "actual_widths_cm": {
+    "north-lane": 301,
+    "cross-lane": 269,
+    "old-west": 304
+  },
+  "bay_limits": [
+    {
+      "id": "drop-A",
+      "van_min_clear_width_cm": 270,
+      "accept_new_through_ms": 61000
+    },
+    {
+      "id": "drop-B",
+      "van_min_clear_width_cm": 250,
+      "accept_new_through_ms": 63200
     }
   ]
 }
