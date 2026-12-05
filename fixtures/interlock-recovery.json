@@ -1,0 +1,31 @@
+{
+  "separate_from": "balance-followup",
+  "clock_unit": "common_ms",
+  "round": "yard-night-17",
+  "old_vehicle": {
+    "id": "van-12",
+    "entry_at": 69012,
+    "old_route": "S1",
+    "partial_unload_at": 69049,
+    "return_only": "spur-C",
+    "turn_witness": "west-warden-92",
+    "at_return_gate": 69200,
+    "clears_barrier_at": 69418
+  },
+  "new_vehicle": {
+    "id": "van-15",
+    "request_at": 69210,
+    "requested_route": "S1",
+    "earliest_arrival": 69784,
+    "berth_until": 69922
+  },
+  "local_hydraulics": {
+    "unsafe_old_drain_alarm_at": 69092,
+    "alternative_actual_clear_after": 69500,
+    "alternative_safe_until": 70030,
+    "physical_drain_required": "detour-drain",
+    "independent_s1_level_upper_mm": 27,
+    "spur_c_local_exit_upper_mm": 22
+  },
+  "restart_drill": "restart dispatch after its first unacknowledged switchboard command"
+}

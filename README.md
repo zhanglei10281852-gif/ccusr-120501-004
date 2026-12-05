@@ -5,3 +5,5 @@
 `fixtures/` 保存合成的现场记录和设备资料，`protocol.md` 说明字段与数据的单位。记录所用的时间起点均为各自场景的本地联调时钟。
 
 运行环境为 Python 3.11。用 `python -m unittest discover -s tests -v` 检查资料和数据文件可读取，无须连接外部设备或服务。
+
+泵和分流闸独立接点的现场联调入口见 `interlock.md`。路牌回单和水量证据见 `water-balance.md`。
