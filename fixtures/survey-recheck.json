@@ -1,0 +1,12 @@
+{
+  "request": "road-review-47",
+  "from": "road-audit-cabin",
+  "time_ms": 64440,
+  "seen_profile": "rain-old-25",
+  "range_cm": [
+    71,
+    99
+  ],
+  "target_map": "depot-L2",
+  "actually_observed_later": "scan-15"
+}

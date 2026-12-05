@@ -1,0 +1,133 @@
+{
+  "record_set": "换网关后的路政回查，与首次无线分配的候选顺序分开。",
+  "width_cm": 269,
+  "wheel_bands_cm": [
+    [
+      -98,
+      -72
+    ],
+    [
+      72,
+      98
+    ]
+  ],
+  "field_approach": "service-lane-post-W",
+  "maps": [
+    {
+      "map": "depot-L1",
+      "landmarks": [
+        [
+          0,
+          0
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          19,
+          4
+        ]
+      ],
+      "slope_ref": "yard-b7"
+    },
+    {
+      "map": "depot-L2",
+      "landmarks": [
+        [
+          0,
+          1
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          20,
+          5
+        ]
+      ],
+      "slope_ref": "yard-b8"
+    }
+  ],
+  "device_anchors": [
+    {
+      "probe": "scan-car",
+      "boot": 7,
+      "tick": 440,
+      "common_at": [
+        64185,
+        64191
+      ]
+    },
+    {
+      "probe": "stopped-reader",
+      "boot": 9,
+      "tick": 50,
+      "common_at": [
+        64170,
+        64180
+      ]
+    }
+  ],
+  "vehicle_position": [
+    {
+      "scan": 13,
+      "station_m": [
+        24.2,
+        2.1
+      ],
+      "rear_axis": "axle-12",
+      "at": 64186
+    },
+    {
+      "scan": 14,
+      "station_m": [
+        26.1,
+        2.5
+      ],
+      "rear_axis": "axle-12",
+      "at": 64306
+    },
+    {
+      "scan": 15,
+      "station_m": [
+        25.1,
+        2.0
+      ],
+      "rear_axis": "axle-12",
+      "at": 64597
+    }
+  ],
+  "static_native": [
+    {
+      "point": "outer-bend-5",
+      "housing": "yard-b8",
+      "boot": 9,
+      "tick": 50,
+      "depth_mm": 31,
+      "stopped": true,
+      "confidence_width_cm": 31
+    },
+    {
+      "point": "outer-bend-5",
+      "housing": "yard-b8",
+      "boot": 9,
+      "tick": 111,
+      "depth_mm": 22,
+      "stopped": false,
+      "confidence_width_cm": 31
+    }
+  ],
+  "actual_survey_retry": [
+    {
+      "event": "site-recheck-9",
+      "vehicle": "survey-5",
+      "request": "road-review-47",
+      "actual_at": 64594,
+      "width_confirmed_cm": 269,
+      "on_site_witness": "gauge-retry-6",
+      "date_map": "depot-L2"
+    }
+  ]
+}
