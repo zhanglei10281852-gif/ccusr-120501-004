@@ -10,7 +10,7 @@
 {"node": "U3", "boot": 12, "seq": 9, "tick": 11000, "depth_mm": 24, "setup": "u3-1"}
 {"node": "U3", "boot": 12, "seq": 10, "tick": 12000, "depth_mm": 26, "setup": "u3-1"}
 {"node": "U3", "boot": 12, "seq": 11, "tick": 13000, "depth_mm": 31, "setup": "u3-1"}
-{"node": "U3", "boot": 12, "seq": 12, "tick": 14000, "depth_mm": 56, "setup": "u3-1"}
+{"node": "U3", "boot": 12, "seq": 12, "tick": 14000, "depth_mm": 33, "setup": "u3-1"}
 {"node": "BX9", "boot": 4, "seq": 6, "tick": 8000, "depth_mm": 19, "setup": "bx9-1"}
 {"node": "BX9", "boot": 4, "seq": 7, "tick": 9000, "depth_mm": 21, "setup": "bx9-1"}
 {"node": "BX9", "boot": 4, "seq": 8, "tick": 10000, "depth_mm": 21, "setup": "bx9-1"}
@@ -20,3 +20,6 @@
 {"node": "BX9", "boot": 4, "seq": 12, "tick": 14000, "depth_mm": 24, "setup": "bx9-1"}
 {"node": "BX9", "boot": 4, "seq": 13, "tick": 15000, "depth_mm": 25, "setup": "bx9-1"}
 {"node": "BX9", "boot": 4, "seq": 14, "tick": 16000, "depth_mm": 25, "setup": "bx9-1"}
+{"node": "U3", "boot": 12, "seq": 13, "tick": 15000, "depth_mm": 32, "setup": "u3-1"}
+{"node": "U3", "boot": 12, "seq": 14, "tick": 16000, "depth_mm": 29, "setup": "u3-1"}
+{"node": "U3", "boot": 12, "seq": 15, "tick": 17000, "depth_mm": 56, "setup": "u3-1"}

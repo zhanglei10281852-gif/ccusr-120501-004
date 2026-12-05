@@ -5,7 +5,11 @@
     "prior_release": 54240,
     "local_field_confirmation": "prior-witness-1",
     "independent_west_exit": "west-exit",
-    "staff_starts": 52000
+    "staff_starts": 52000,
+    "retreat_only_scope": [
+      "drop-A",
+      "spur-C"
+    ]
   },
   "radio_east_and_worker_west": {
     "first_dispatch": "radio-east",
@@ -96,6 +100,16 @@
       "clock_calibration_received": 61500,
       "can_evaluate_from": 61500
     },
+    "local_egress_confirmation": {
+      "van": "van-2",
+      "route": "west-exit",
+      "epoch": 4,
+      "actual_witness_at": 59910,
+      "purpose": "exit-only",
+      "width_cm": 304,
+      "measured_mm": 18,
+      "outlet": "spur-C"
+    },
     "next_confirm": [
       {
         "van": "van-2",
@@ -107,7 +121,7 @@
         "van": "van-3",
         "event": "direct-entrance-accepted",
         "stop": "drop-B",
-        "at": 63090
+        "at": 64090
       }
     ]
   }

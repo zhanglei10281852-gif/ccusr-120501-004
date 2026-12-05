@@ -155,7 +155,7 @@
     {
       "id": "drop-B",
       "van_min_clear_width_cm": 250,
-      "accept_new_through_ms": 63200
+      "accept_new_through_ms": 64500
     }
   ]
 }

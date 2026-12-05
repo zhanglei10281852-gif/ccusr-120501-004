@@ -82,7 +82,7 @@
   "later_arrivals": [
     {
       "van": "van-3",
-      "seen_at": 63090,
+      "seen_at": 64090,
       "required": "drop-B",
       "width_cm": 252
     }

@@ -1,0 +1,65 @@
+{
+  "legacy_terminal": "van-2",
+  "epoch": 4,
+  "local_common_offset": [
+    50112,
+    50124
+  ],
+  "codes": [
+    {
+      "byte": 4,
+      "route": "north-link"
+    },
+    {
+      "byte": 7,
+      "route": "west-exit"
+    },
+    {
+      "byte": 9,
+      "route": "footpath"
+    }
+  ],
+  "position_samples": [
+    {
+      "vehicle": 2,
+      "device": "short-range-rx",
+      "boot": 7,
+      "tick": 326,
+      "gate": "drop-A-inside",
+      "at": [
+        58691,
+        58699
+      ]
+    },
+    {
+      "vehicle": 2,
+      "device": "short-range-rx",
+      "boot": 7,
+      "tick": 669,
+      "gate": "spur-C-inside",
+      "at": [
+        59941,
+        59951
+      ]
+    },
+    {
+      "vehicle": 3,
+      "device": "berth-terminal",
+      "boot": 12,
+      "tick": 8,
+      "gate": "drop-B",
+      "at": [
+        64097,
+        64101
+      ]
+    }
+  ],
+  "new_vehicle_view": {
+    "van": "van-3",
+    "permit_format": "segments-json",
+    "depot_departure_allowed_by": [
+      64090,
+      64125
+    ]
+  }
+}
