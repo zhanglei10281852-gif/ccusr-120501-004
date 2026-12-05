@@ -1,4 +1,4 @@
-"""Offline reader on the local road authority's position board."""
+"""路政端离线读取本机路牌回单。"""
 import hashlib
 import json
 from pathlib import Path
@@ -16,17 +16,17 @@ by_ref = {row['ref']: row for row in rows}
 for row in rows:
     if row['outcome'] == 'adopted':
         if row['incoming_map'] != row['installed_map'] or row['applied_ms'] is None:
-            raise ValueError('adoption without matching installed map')
+            raise ValueError('已采用的来件必须匹配本机底图')
         if row['prior_ref']:
             prior = by_ref[row['prior_ref']]
             if prior['section'] != row['section'] or prior['outcome'] != 'mismatch':
-                raise ValueError('correction does not refer to the local import refusal')
+                raise ValueError('修正单未引用本机相同路段的拒收回单')
             if not row['pump_event'] or row['evidence_sha256'] != evidence:
-                raise ValueError('reopen receipt lacks its own physical evidence')
+                raise ValueError('重开回单缺少相符的物理凭据')
     if row['outcome'] == 'actual-trip':
         prior = by_ref[row['prior_ref']]
         if prior['outcome'] != 'adopted' or prior['section'] != row['section']:
-            raise ValueError('actual evidence refers to the wrong local adoption')
+            raise ValueError('事后实测指向了其他路段或其他采用记录')
         if row['received_ms'] <= prior['applied_ms'] or row['evidence_sha256'] != actual_evidence:
-            raise ValueError('post-trip evidence must be independently received')
+            raise ValueError('后验实测须由当地台另行收到')
 print(json.dumps(rows, ensure_ascii=False))

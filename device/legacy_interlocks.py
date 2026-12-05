@@ -1,4 +1,4 @@
-"""Local synthetic pump and barrier electronics, each with independent custody."""
+"""独立运行的合成泵柜与分流闸柜。"""
 
 import argparse
 from dataclasses import dataclass, field
