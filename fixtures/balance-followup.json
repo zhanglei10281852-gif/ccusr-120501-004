@@ -1,6 +1,6 @@
 {
   "georeference": "depot-L2",
-  "scenario": "供旧验收台缩小或保留未知的累计流量接续边界",
+  "scenario": "供旧验收台缩小或保留未知的累计流量接续边界；与首次网关分派及其U3来件属不同试验轮。",
   "terminal_events": [
     {
       "device": "S1",
@@ -19,7 +19,7 @@
     {
       "device": "S1",
       "gate": "footpath",
-      "at": 65510,
+      "at": 65585,
       "active": "closing",
       "adopted": "pending-measurement"
     }
@@ -36,14 +36,78 @@
     ]
   },
   "following": {
-    "van": "van-9",
+    "van": "van-11",
     "needs_departure_at": 65470,
-    "complete_trip_time_ms": 1100,
+    "complete_trip_time_ms": 620,
     "existing_order_state": "waiting",
+    "wheel_bands_cm": [
+      [
+        -98,
+        -72
+      ],
+      [
+        72,
+        98
+      ]
+    ],
+    "wheel_proof": "scan-15",
+    "physical_width_cm": 251,
+    "actual_width_cm": 269,
     "route_options": [
-      "west-escape",
       "outer-bend"
-    ]
+    ],
+    "board_has_read_revision": "depot-L2"
+  },
+  "common_baseline": {
+    "station": "outer-bend",
+    "at": [
+      65400,
+      65408
+    ],
+    "same_channel": "discharge-cut",
+    "direct_level_mm": [
+      29,
+      33
+    ],
+    "allowable_depth_mm": 38,
+    "surface_m2": [
+      15.8,
+      17.4
+    ],
+    "initial_gate_service_commit_until_ms": 66850,
+    "actual_closure_65585_is_response_not_fixed_schedule": true
+  },
+  "separate_post_reconnect_test": {
+    "baseline_at": [
+      66034,
+      66042
+    ],
+    "direct_level_mm": [
+      24,
+      27
+    ],
+    "adopted_channel": "safe-bypass",
+    "measured_input_l_s": [
+      7.8,
+      8.3
+    ],
+    "observed_output_l_s": [
+      12.1,
+      12.6
+    ],
+    "same_reach": "outer-bend",
+    "road_width_cm": 269,
+    "postcheck_gate": {
+      "state": "open",
+      "from": 66060,
+      "until": 67100,
+      "source": "S1-device-6"
+    },
+    "van11_attempt": {
+      "request_at": 66102,
+      "vehicle_report_at": 66148,
+      "arrived_at": 66768
+    }
   },
   "physical_followup": [
     {
