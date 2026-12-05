@@ -1,0 +1,9 @@
+{"at": 65997, "unit": "position-board-2", "type": "import-refused", "local_ref": "R-B17", "submitted": "depot-L1", "installed": "depot-L2", "section": "outer-bend", "still_closed": true}
+{"at": 66008, "unit": "P2", "type": "accepted", "command": "reopen-flow-6", "requested_port": "O2", "stage": "test-low"}
+{"at": 66011, "unit": "P2", "type": "contact-read", "command": "reopen-flow-6", "actual_port": "O1", "stage": "transition"}
+{"at": 66015, "unit": "P2", "type": "contact-read", "command": "reopen-flow-6", "actual_port": "O2", "stage": "test-low", "physical_valve": "latched"}
+{"at": 66018, "unit": "P2", "type": "actual-flow", "command": "reopen-flow-6", "actual_port": "O2", "stage": "test-low", "flow_l_s": 12.4}
+{"at": 66046, "unit": "position-board-2", "type": "import-accepted", "local_ref": "R-B18", "submitted": "depot-L2", "installed": "depot-L2", "section": "outer-bend", "pump_stage": "reopen-flow-6", "wheel_scan": 15, "unaffected_section": "spur-C"}
+{"at": 66060, "unit": "S1-device-6", "type": "actual-gate", "local_ref": "R-B18", "section": "outer-bend", "state": "open"}
+{"at": 66768, "unit": "van-11", "type": "arrival", "local_ref": "R-B18", "section": "outer-bend", "at_full_berth": true}
+{"at": 66812, "unit": "warehouse-side", "type": "unloaded", "local_ref": "R-B18", "van": "van-11", "article": "pump-spares-N17"}

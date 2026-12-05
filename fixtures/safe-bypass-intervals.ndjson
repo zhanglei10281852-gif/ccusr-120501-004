@@ -1,0 +1,5 @@
+{"meter": "inlet-new", "port": "I2", "revision": 9, "reach": "outer-bend", "channel": "safe-bypass", "start": [66017, 66020], "end": [66432, 66437], "flow_l_s": [7.8, 8.3]}
+{"meter": "outlet-2", "port": "O2", "revision": 5, "reach": "outer-bend", "channel": "safe-bypass", "start": [66022, 66026], "end": [66460, 66465], "flow_l_s": [12.1, 12.6]}
+{"meter": "inlet-new", "port": "I2", "revision": 9, "reach": "outer-bend", "channel": "safe-bypass", "start": [66417, 66424], "end": [67010, 67014], "flow_l_s": [8.0, 8.9]}
+{"meter": "outlet-2", "port": "O2", "revision": 5, "reach": "outer-bend", "channel": "safe-bypass", "start": [66441, 66452], "end": [66930, 66935], "flow_l_s": [11.7, 12.4]}
+{"meter": "outlet-2", "port": "O1", "revision": 4, "reach": "outer-bend", "channel": "discharge-cut", "start": [66418, 66423], "end": [66995, 66997], "flow_l_s": [18.1, 18.6]}

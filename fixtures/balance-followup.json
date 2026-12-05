@@ -87,14 +87,6 @@
       27
     ],
     "adopted_channel": "safe-bypass",
-    "measured_input_l_s": [
-      7.8,
-      8.3
-    ],
-    "observed_output_l_s": [
-      12.1,
-      12.6
-    ],
     "same_reach": "outer-bend",
     "road_width_cm": 269,
     "postcheck_gate": {
@@ -107,7 +99,10 @@
       "request_at": 66102,
       "vehicle_report_at": 66148,
       "arrived_at": 66768
-    }
+    },
+    "certified_flow_intervals": "safe-bypass-intervals.ndjson",
+    "actual_switchyard_capture": "junction-feedback.ndjson",
+    "local_authority_import": "reopen-terminal.sqlite3"
   },
   "physical_followup": [
     {
