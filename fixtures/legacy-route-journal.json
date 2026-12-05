@@ -1,0 +1,34 @@
+{
+  "station": "depot",
+  "time_basis": {
+    "day": "2026-11-30",
+    "timezone": "+08:00",
+    "reference_device": "dock-west",
+    "local_to_common_lo_ms": 50112,
+    "local_to_common_hi_ms": 50124
+  },
+  "records": [
+    {
+      "journal_id": "gate-A-95",
+      "local_ms": 7510,
+      "route": "north-link",
+      "kind": "right-issued",
+      "van": "van-2"
+    },
+    {
+      "journal_id": "gate-A-96",
+      "local_ms": 8020,
+      "route": "north-link",
+      "kind": "actually-entered",
+      "van": "van-2"
+    },
+    {
+      "journal_id": "bay-A-21",
+      "local_ms": 8570,
+      "route": "north-link",
+      "kind": "partial-offload",
+      "van": "van-2",
+      "crate_count": 3
+    }
+  ]
+}

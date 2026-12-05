@@ -1,0 +1,137 @@
+{
+  "clocks": [
+    {
+      "device": "pump-legacy",
+      "boot": 6,
+      "local": 3014,
+      "common": [
+        53702,
+        53710
+      ]
+    },
+    {
+      "device": "pump-cart",
+      "boot": 13,
+      "local": 399,
+      "common": [
+        53512,
+        53522
+      ]
+    }
+  ],
+  "pipes": [
+    {
+      "id": "legacy-dry",
+      "in": "under-east",
+      "exit": "ditch-internal",
+      "capacity_L_per_min": 84,
+      "by": "pump-legacy"
+    },
+    {
+      "id": "mobile-run-4",
+      "in": "under-west",
+      "exit": "path-cut",
+      "capacity_L_per_min": 44,
+      "by": "pump-cart"
+    },
+    {
+      "id": "mobile-run-5",
+      "in": "under-west",
+      "exit": "ditch-internal",
+      "capacity_L_per_min": 78,
+      "by": "pump-cart"
+    }
+  ],
+  "elevation_records": [
+    {
+      "point": "under-west",
+      "instrument": "BX9",
+      "mount": "base-a8",
+      "datum_mm": -128,
+      "allowed_from": 57000
+    },
+    {
+      "point": "under-west",
+      "instrument": "BX9",
+      "mount": "base-a9",
+      "datum_mm": -147,
+      "allowed_from": 64400
+    },
+    {
+      "point": "path-cut",
+      "instrument": "U3",
+      "mount": "base-stage-8",
+      "datum_mm": 63,
+      "allowed_from": 51000
+    }
+  ],
+  "pump_scenarios": [
+    {
+      "id": "f2",
+      "device": "pump-cart",
+      "receive_at": 54240,
+      "targets": [
+        {
+          "min": 21,
+          "max": 34,
+          "pipe": "mobile-run-4"
+        },
+        {
+          "min": 23,
+          "max": 45,
+          "pipe": "mobile-run-5"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "device": "pump-legacy",
+      "receive_at": 55210,
+      "drive_stage": 3
+    }
+  ],
+  "reports": [
+    {
+      "fixture": "mobile",
+      "device": "pump-cart",
+      "boot": 13,
+      "tick": 1384,
+      "action": "started",
+      "plan": "f2",
+      "stage": 0,
+      "pipe": "mobile-run-4",
+      "litres_per_min": 29
+    },
+    {
+      "fixture": "mobile",
+      "device": "pump-cart",
+      "boot": 13,
+      "tick": 3562,
+      "action": "started",
+      "plan": "f2",
+      "stage": 1,
+      "pipe": "mobile-run-5",
+      "litres_per_min": 42
+    },
+    {
+      "fixture": "mobile",
+      "device": "pump-cart",
+      "boot": 13,
+      "tick": 3021,
+      "action": "plan_received",
+      "plan": "f2",
+      "stage": 1
+    },
+    {
+      "fixture": "mobile",
+      "device": "pump-cart",
+      "boot": 13,
+      "tick": 5111,
+      "action": "local_cut",
+      "plan": "f2",
+      "stage": 1,
+      "pipe": "mobile-run-5",
+      "litres_per_min": 0
+    }
+  ]
+}
